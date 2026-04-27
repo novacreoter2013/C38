@@ -1,0 +1,64 @@
+body {
+    background-color: royalblue;
+}
+.pimg1, .pimg2, .pimg3 {
+    position: relative; 
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+.pimg1 {
+    background-Image: url("image1.png");
+    min-height: 100%;
+}
+
+.pimg2 {
+    background-Image: url("image2.png");
+     min-height: 400px;
+}
+
+.pimg3 {
+    background-Image: url("image.png");
+     min-height: 400px;
+}
+
+section {
+    text-align: center;
+    padding: 50px 80px;
+}
+
+section-light {
+    background-color: #f4f4f4;
+    color: #666;
+}
+
+ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    font-size: 27px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: #000;
+}
+
+.ptext .border {
+    background-color: #111;
+    color: #fff;
+padding: 20px;}
+
+.ptext .trans .border {
+    background-color: transparent;
+
+}
+
+@media(max-width: 568px) {
+    .pimg1, .pimg2, .pimg3 {
+        background-attachment: scroll;
+    }
+}
