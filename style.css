@@ -1,7 +1,7 @@
 body {
     background-color: royalblue;
 }
-.pimg1, .pimg2, .pimg3 {
+.pimg1, .pimg2, .pimg3, .pimg4 {
     position: relative; 
     opacity: 0.70;
     background-position: center;
@@ -13,7 +13,7 @@ body {
 
 .pimg1 {
     background-Image: url("image1.png");
-    min-height: 100%;
+    min-height: 400px;
 }
 
 .pimg2 {
@@ -22,6 +22,10 @@ body {
 }
 
 .pimg3 {
+    background-Image: url("image3.png");
+     min-height: 400px;}
+
+.pimg4 {
     background-Image: url("image.png");
      min-height: 400px;
 }
